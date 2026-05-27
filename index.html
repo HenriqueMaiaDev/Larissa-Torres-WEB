@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Larissa Torres</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- =========================
+       HERO / PRIMEIRA DOBRA
+       Foto principal da Larissa + nome + texto curto
+  ========================== -->
+  <header class="hero" id="topo">
+    <img class="hero-bg" src="images/testeTiaLari.png" alt="Larissa Torres">
+
+    <div class="hero-content">
+      <h1 class="nome">Larissa Torres</h1>
+
+      <div class="sobre-box">
+        <p>
+          Sou especialista em Applied Behavior Analysis (ABA) e pós-graduada em Integração Sensorial.</br>
+
+        Atuo há 3 anos no atendimento infantil, com experiência em Centro de Reabilitação e em clínica privada.
+        </p>
+      </div>
+    </div>
+
+   <!-- Botão do menu -->
+<div class="menu-wrap">
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuDropdown">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- Menu suspenso -->
+  <nav class="menu-dropdown" id="menuDropdown">
+    <a href="#topo">Início</a>
+    <a href="#meu-trabalho">Meu trabalho</a>
+    <a href="#informacoes">Informações</a>
+    <a href="#contato">Fale comigo</a>
+
+  </nav>
+</div>
+    </header>
+    <div class="hero-divider"></div>
+
+  <!-- =========================
+       CONTEÚDO PRINCIPAL
+       A partir daqui começa o fundo de dinossauros
+  ========================== -->
+  <main>
+    <!-- =========================
+         BLOCO 1
+         Imagem à esquerda / texto à direita
+    ========================== -->
+    <section class="story-block reveal" id = "meu-trabalho">
+      <div class="container story-grid">
+        <figure class="story-image reveal">
+          <img src="images/atendimento1.png" alt="Atendimento 1">
+        </figure>
+
+        <div class="story-text reveal delay-1">
+          <h2>Atendimento com acolhimento e presença</h2>
+          <p>
+           Em um ambiente acolhedor e preparado com cuidado, cada atendimento é conduzido com atenção genuína e respeito ao tempo da criança. Através de atividades lúdicas e personalizadas, o desenvolvimento acontece de forma leve e natural, fortalecendo o vínculo, a confiança e a autonomia em cada sessão.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         BLOCO 2
+         Texto à esquerda / imagem à direita
+         A classe reverse inverte o layout no desktop
+    ========================== -->
+    <section class="story-block reveal">
+      <div class="container story-grid reverse">
+        <figure class="story-image reveal">
+          <img src="images/atendimento2.jpeg" alt="Atendimento 2">
+        </figure>
+
+        <div class="story-text reveal delay-1">
+          <h2>Um cuidado pensado para cada fase</h2>
+          <p>
+           Cada etapa do desenvolvimento infantil é única, e por isso, o cuidado também precisa ser. As atividades são planejadas de acordo com as necessidades, interesses e desafios de cada criança, respeitando seu ritmo e potencial. Com estratégias lúdicas e direcionadas, promovemos habilidades motoras, cognitivas e sensoriais de forma natural, transformando o brincar em um caminho significativo para o desenvolvimento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         BLOCO 3
+         Imagem à esquerda / texto à direita
+    ========================== -->
+    <section class="story-block reveal">
+      <div class="container story-grid">
+        <figure class="story-image reveal">
+          <img src="images/atendimento3.png" alt="Atendimento 3">
+        </figure>
+
+        <div class="story-text reveal delay-1">
+          <h2>Desenvolvimento com leveza e propósito</h2>
+          <p>
+            Aprender pode, e deve, ser leve, divertido e cheio de significado. Por meio do brincar e de atividades terapêuticas personalizadas, cada conquista se transforma em uma experiência positiva que fortalece a autonomia, a autoestima e as habilidades essenciais para o dia a dia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SEÇÃO FIXA / EXPLICATIVA
+         Background fixo com card central
+         Explica Terapia Ocupacional e ABA
+    ========================== -->
+    <section class="info-fixed" id = "informacoes">
+      <div class="info-overlay"></div>
+
+      <div class="container">
+        <div class="info-card reveal">
+          <h2 class="info-title">Integração Sensorial</h2>
+          <p>
+            Nos atendimentos de Integração Sensorial, meu olhar é voltado para compreender como a criança percebe, organiza e responde aos estímulos do corpo e do ambiente. Através do brincar e de experiências sensoriais planejadas, trabalho habilidades que ajudam na regulação emocional, atenção, coordenação, autonomia e participação na rotina.</br>
+
+            Cada sessão é conduzida de forma acolhedora e individualizada, respeitando o ritmo e as necessidades da criança, para que ela consiga participar das Atividades de Vida Diária (AVDs) e das Atividades Instrumentais de Vida Diária (AIVDs) com mais conforto, autonomia e segurança.
+          </p>
+
+          <h3>Tratamento ABA</h3>
+          <p>
+            Na Terapia Ocupacional dentro da ABA (Applied Behavior Analysis), meu trabalho é ajudar a criança a desenvolver autonomia, participação e qualidade de vida de forma leve, respeitosa e individualizada.</br>
+            
+            Os atendimentos acontecem através do brincar, da construção de vínculo e de estratégias práticas para comunicação, regulação emocional, interação social e independência nas atividades do dia a dia.
+
+             
+          </p>
+        </div> 
+      </div>
+    </section>
+
+    <!-- =========================
+         FORMULÁRIO
+         Ao enviar, abre o WhatsApp com a mensagem pronta
+    ========================== -->
+    <section class="contact-section" id="contato">
+      <div class="container">
+        <div class="contact-card reveal">
+          <h2 class="contact-title">Fale com a Larissa</h2>
+          <p class="contact-subtitle">
+            Preencha os dados abaixo e continue o atendimento pelo WhatsApp.
+          </p>
+
+          <form id="contactForm" class="contact-form">
+            <div class="form-field">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="form-field">
+              <label for="idade">Idade</label>
+              <input type="number" id="idade" name="idade" placeholder="Digite a idade" required>
+            </div>
+
+            <div class="form-field">
+              <label for="ajuda">Como posso te ajudar?</label>
+              <textarea id="ajuda" name="ajuda" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+            </div>
+
+            <button type="submit" class="form-button">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- =========================
+     FOOTER
+     Rodapé moderno e elegante
+========================= -->
+<footer class="site-footer" id="footer">
+  <div class="container footer-content">
+
+    <!-- Marca / apresentação -->
+    <div class="footer-brand">
+      <h3>Larissa Torres</h3>
+      <p>
+        Terapia Ocupacional com um olhar acolhedor, humano e dedicado ao
+        desenvolvimento, autonomia e bem-estar de cada paciente.
+      </p>
+    </div>
+
+    <!-- Navegação -->
+    <div class="footer-links">
+      <h4>Navegação</h4>
+      <ul>
+        <li><a href="#topo">Início</a></li>
+        <li><a href="#meu-trabalho">Meu trabalho</a></li>
+        <li><a href="#informacoes">Informações</a></li>
+        <li><a href="#contato">Fale comigo</a></li>
+      </ul>
+    </div>
+
+    <!-- Dados profissionais -->
+    <div class="footer-info">
+      <h4>Informações</h4>
+      <p><strong>CREFITO:</strong> 3/25412-TO</p>
+      <p><strong>CNPJ:</strong> 54.007.913/0001-69</p>
+      <p><strong>WhatsApp:</strong> (16) 99250-0807</p>
+      <p>
+        <strong>Instagram:</strong>
+        <a href="https://www.instagram.com/to.larissatorres/" target="_blank">
+          @to.larissatorres
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Larissa Torres. Todos os direitos reservados.</p>
+  </div>
+</footer>
+  </main>
+
+  <script src="script.js" defer></script>
+  <div class="floating-contact">
+  <a href="https://wa.me/5516992500807" target="_blank" aria-label="WhatsApp">
+    <img src="images/whats.webp" alt="WhatsApp">
+  </a>
+
+  <a href="https://www.instagram.com/to.larissatorres/" target="_blank" aria-label="Instagram">
+    <img src="images/instagram.png" alt="Instagram">
+  </a>
+</div>
+</body>
+</html>
